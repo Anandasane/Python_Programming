@@ -43,3 +43,16 @@ print(s)
 nums = list(s)
 print(nums)
 print(single_nums(nums))
+
+
+def reverse(s):
+    i, j = 0 , len(s) -1
+    temp 
+    while i<j:
+        temp = i
+        i = j 
+        j = temp
+        i , j = i+1 , j-1
+    return s
+
+s  = input('Enter a String: ')   
